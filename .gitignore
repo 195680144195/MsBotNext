@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# 环境
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 项目运行数据与敏感文件
+logs/
+data/
+config/*.json
+!config/*.example.json
+*api_key*.txt
+*.bak
+
+# 系统
+.DS_Store
+Thumbs.db

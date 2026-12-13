@@ -1,0 +1,7 @@
+{
+  "ws_url": "ws://127.0.0.1:3001",
+  "access_token": null,
+  "api_timeout": 10.0,
+  "ping_interval": 30.0,
+  "ping_timeout": 15.0
+}

@@ -1,0 +1,13 @@
+{
+  "super_admins": [
+    "123456789"
+  ],
+  "disabled_plugins": [],
+  "notify_group_id": [],
+  "group_filter_mode": 0,
+  "group_filter_list": [],
+  "log_filtered": 0,
+  "reconnect_delay": 5.0,
+  "max_concurrent_messages": 32,
+  "log_retention_days": 7
+}
